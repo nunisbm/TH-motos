@@ -1,0 +1,6 @@
+# Só para as ferramentas de foto (o site e o build não precisam de Python)
+pillow>=11.3
+playwright>=1.40
+rembg[cpu]>=2.0.50
+opencv-python-headless>=4.8
+numpy>=1.24

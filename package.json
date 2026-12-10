@@ -1,0 +1,12 @@
+{
+  "name": "th-motos-catalogo",
+  "private": true,
+  "type": "module",
+  "description": "Catálogo digital da TH Motos Elétricas",
+  "scripts": {
+    "build": "node tools/build.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3600 3600"><defs>
+<linearGradient id="g-bolt" x1="0" y1="125" x2="0" y2="1557" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ff8a3a"/><stop offset="1" stop-color="#ec4a1e"/></linearGradient>
+<linearGradient id="g-ele" x1="0" y1="760" x2="0" y2="1310" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffb347"/><stop offset="1" stop-color="#f6762a"/></linearGradient>
+</defs><rect width="3600" height="3600" rx="700" fill="#0d0d0f"/><g transform="translate(1800 1800) scale(0.98) translate(-1690 -840)"><polygon points="418,126 160,467 700,469 281,1429 753,1433 1171,472 1508,474 1801,132" fill="#fff"/><polygon points="2758,134 2540,647 2322,645 1837,1015 2382,1018 2198,1439 2675,1440 3232,138" fill="#fff"/><polygon points="1877,136 1191,921 1444,927 1007,1557 2293,591 1942,595 2382,142" fill="url(#g-bolt)"/></g></svg>
